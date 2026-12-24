@@ -6,7 +6,7 @@ import SuperButton from "../../../components/SuperComponents/SuperButton/SuperBu
 import {getAuthUserDataTC, logOutTC} from "../../p1-login/bll/loginReducer";
 import {PATH} from "../../../components/routes/Routes";
 import s from "./../profile.module.css"
-import img from "../../../components/img/user-1.png"
+import img from "./avatar.svg"
 import c from '../../../components/commonStyle/common.module.css'
 
 export const Profile = () => {
